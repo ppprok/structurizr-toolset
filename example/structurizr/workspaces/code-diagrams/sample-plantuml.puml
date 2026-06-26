@@ -1,0 +1,10 @@
+@startuml
+actor User
+rectangle "Web App" as Web
+rectangle "API" as Api
+database "Database" as Db
+
+User --> Web
+Web --> Api
+Api --> Db
+@enduml
